@@ -32,9 +32,6 @@
 <br>
 
 <a href="https://github.com/langbai1225"><img src="https://img.shields.io/badge/GitHub-langbai1225-5aa9ff?style=for-the-badge&logo=github&logoColor=000000" alt="GitHub"/></a>
-<a href="https://linkedin.com/in/langbai1225"><img src="https://img.shields.io/badge/LinkedIn-langbai1225-5aa9ff?style=for-the-badge&logo=linkedin&logoColor=000000" alt="LinkedIn"/></a>
-<a href="https://twitter.com/langbai1225"><img src="https://img.shields.io/badge/X-langbai1225-5aa9ff?style=for-the-badge&logo=x&logoColor=000000" alt="X"/></a>
-<a href="https://langbai1225.dev"><img src="https://img.shields.io/badge/Website-langbai1225.dev-5aa9ff?style=for-the-badge&logo=googlechrome&logoColor=000000" alt="Website"/></a>
 <a href="mailto:3942091651@qq.com"><img src="https://img.shields.io/badge/Mail-3942091651@qq.com-5aa9ff?style=for-the-badge&logo=gmail&logoColor=000000" alt="Email"/></a>
 
 </div>
